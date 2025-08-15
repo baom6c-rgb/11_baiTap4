@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tính lãi ngân hàng</title>
+</head>
+<body>
+<script>
+    let soTienBanDau = parseFloat(prompt("Nhập số tiền ban đầu:"));
+    let soThang = parseInt(prompt("Nhập số tháng gửi:"));
+    let laiSuat = parseFloat(prompt("Nhập lãi suất hàng tháng (%):")) / 100;
+
+    let soTienCuoi = soTienBanDau;
+
+
+    for (let i = 1; i <= soThang; i++) {
+        soTienCuoi += soTienCuoi * laiSuat;
+    }
+
+    document.write("Số tiền cuối cùng sau " + soThang + " tháng là: " + soTienCuoi.toFixed(2) + " VND");
+</script>
+</body>
+</html>

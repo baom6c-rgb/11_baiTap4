@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>In 4 tam giác vuông</title>
+</head>
+<body>
+<script>
+    let n = 5; // chiều cao tam giác
+
+    // Tam giác 1: góc dưới trái
+    for (let i = 1; i <= n; i++) {
+        for (let j = 1; j <= i; j++) {
+            document.write("*");
+        }
+        document.write("<br>");
+    }
+
+    document.write("<br>");
+
+    // Tam giác 2: góc trên trái
+    for (let i = n; i >= 1; i--) {
+        for (let j = 1; j <= i; j++) {
+            document.write("*");
+        }
+        document.write("<br>");
+    }
+
+    document.write("<br>");
+
+    // Tam giác 3: góc dưới phải
+    for (let i = 1; i <= n; i++) {
+        for (let j = 1; j <= n - i; j++) {
+            document.write("&nbsp;&nbsp;");
+        }
+        for (let j = 1; j <= i; j++) {
+            document.write("*");
+        }
+        document.write("<br>");
+    }
+
+    document.write("<br>");
+
+    // Tam giác 4: góc trên phải
+    for (let i = n; i >= 1; i--) {
+        for (let j = 1; j <= n - i; j++) {
+            document.write("&nbsp;&nbsp;");
+        }
+        for (let j = 1; j <= i; j++) {
+            document.write("*");
+        }
+        document.write("<br>");
+    }
+</script>
+</body>
+</html>
